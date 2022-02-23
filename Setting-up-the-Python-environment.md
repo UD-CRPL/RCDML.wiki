@@ -4,7 +4,7 @@ To run the RCDML pipeline the Python environment with up to date packages needs 
 
 ### Using Anaconda
 
-1.  Install the Anaconda program following their documentation: https://docs.anaconda.com/anaconda/install/index.html
+1.  Install the Anaconda program following the [Anaconda Documentation](https://docs.anaconda.com/anaconda/install/index.html)
 2.  Load the conda application
 3.  Create the conda environment by running the command: `env create --prefix ./env --file setup/environment.yml`
 4.  Activate the conda environment using the command: `conda activate ./env`
