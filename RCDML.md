@@ -9,5 +9,5 @@ The ML pipeline was evaluated using RNA-seq count and drug response data availab
 ## Getting Started: 
 
 1. [[Setting up the Python environment]]
-2. [[Modifying the configuration file and running the ML pipeline|Running the ML Pipeline]]
+2. [[Modifying the configuration file and running the RCDML pipeline|Running the RCDML Code]]
 3. [[Using the tools to gather results|Tools]]
